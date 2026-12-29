@@ -1,0 +1,36 @@
+{
+    "format":  1,
+    "name":  "My adventures",
+    "games":  [
+                  {
+                      "id":  "the-hundred-year-moth",
+                      "title":  "The Hundred-Year Moth",
+                      "tagline":  "The same palace on the same night, a hundred years apart. Your phone shows one century. Theirs shows the other.",
+                      "version":  1,
+                      "kind":  "two-phones",
+                      "players":  2,
+                      "minutes":  60,
+                      "orientation":  "portrait",
+                      "file":  "games/the-hundred-year-moth-1.zip",
+                      "cover":  "games/the-hundred-year-moth-1.jpg",
+                      "size":  6410054,
+                      "sha256":  "a64bdc4dfc5fa8aab33eabda59cdd033c3273d11e344df893ddc1964ff5e73fa",
+                      "print":  "9ae36d339458be9df7e8b7efcd0d07a690829d5943706d73c96dfc58d3665cac"
+                  },
+                  {
+                      "id":  "the-long-low-tide",
+                      "title":  "The Long Low Tide",
+                      "tagline":  "The sea went out nine days ago and hasn\u0027t come back. Walk out onto the seabed and stop the bell.",
+                      "version":  1,
+                      "kind":  "one-screen",
+                      "players":  2,
+                      "minutes":  60,
+                      "orientation":  "portrait",
+                      "file":  "games/the-long-low-tide-1.zip",
+                      "cover":  "games/the-long-low-tide-1.jpg",
+                      "size":  17337949,
+                      "sha256":  "c5c18d4626277af87e9c4234986cad5a8bd56a91fed952a964bf25826a2bc0ea",
+                      "print":  "b0afead5c51e403bbc88bee3027fa61361fd9a64388894af9df2fb52d120ab28"
+                  }
+              ]
+}
