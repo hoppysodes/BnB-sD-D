@@ -3,6 +3,21 @@
     "name":  "My adventures",
     "games":  [
                   {
+                      "id":  "the-folded-country",
+                      "title":  "The Folded Country",
+                      "tagline":  "One of you is standing over a map. The other one is standing in it. Draw them a bridge, fold the hills, and find the village that isn\u0027t there.",
+                      "version":  1,
+                      "kind":  "two-phones",
+                      "players":  2,
+                      "minutes":  75,
+                      "orientation":  "portrait",
+                      "file":  "games/the-folded-country-1.zip",
+                      "cover":  "games/the-folded-country-1.jpg",
+                      "size":  6256185,
+                      "sha256":  "aa87f974a6a1eedce56a2a17d65451013f8d316e0b4a4c9cec7b6abc837b9373",
+                      "print":  "18e1577cb2a5616923a6795dd32a1b0cb29e4f4e46181a29746a6d38e1842876"
+                  },
+                  {
                       "id":  "the-hundred-year-moth",
                       "title":  "The Hundred-Year Moth",
                       "tagline":  "The same palace on the same night, a hundred years apart. Your phone shows one century. Theirs shows the other.",
