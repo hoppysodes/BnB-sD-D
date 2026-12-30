@@ -3,6 +3,21 @@
     "name":  "My adventures",
     "games":  [
                   {
+                      "id":  "the-beast-in-the-wall",
+                      "title":  "The Beast in the Wall",
+                      "tagline":  "Sit back to back. It\u0027s the coldest night of the year, somebody\u0027s knocking on the pipes, and there\u0027s something in the wall between you.",
+                      "version":  1,
+                      "kind":  "two-phones",
+                      "players":  2,
+                      "minutes":  75,
+                      "orientation":  "portrait",
+                      "file":  "games/the-beast-in-the-wall-1.zip",
+                      "cover":  "games/the-beast-in-the-wall-1.jpg",
+                      "size":  7490884,
+                      "sha256":  "3ca96ee527582fa0c05c6aeb05fbec9aec66c259031eb54ad98a33e4629b4a58",
+                      "print":  "a547dbbea05831fd331e79111c7c67eca860699f0c8087fc4a21f2c5c6954c7c"
+                  },
+                  {
                       "id":  "the-folded-country",
                       "title":  "The Folded Country",
                       "tagline":  "One of you is standing over a map. The other one is standing in it. Draw them a bridge, fold the hills, and find the village that isn\u0027t there.",
