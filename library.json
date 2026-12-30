@@ -3,6 +3,21 @@
     "name":  "My adventures",
     "games":  [
                   {
+                      "id":  "never-say-the-last-line",
+                      "title":  "Never Say the Last Line",
+                      "tagline":  "One of you is on a stage, in front of twelve hundred people, and doesn\u0027t know the play. The other one\u0027s got the script, and can\u0027t see the stage.",
+                      "version":  1,
+                      "kind":  "two-phones",
+                      "players":  2,
+                      "minutes":  75,
+                      "orientation":  "portrait",
+                      "file":  "games/never-say-the-last-line-1.zip",
+                      "cover":  "games/never-say-the-last-line-1.jpg",
+                      "size":  7765405,
+                      "sha256":  "0d98a32b9aeb0a8c6326b4d7d6d0660518452a69a8de359c9dd3a34642818784",
+                      "print":  "f61aad2c149980e043516d2c8046662e7ca7d859c538cc8996f15fe2e0a95ca6"
+                  },
+                  {
                       "id":  "the-beast-in-the-wall",
                       "title":  "The Beast in the Wall",
                       "tagline":  "Sit back to back. It\u0027s the coldest night of the year, somebody\u0027s knocking on the pipes, and there\u0027s something in the wall between you.",
